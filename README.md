@@ -68,7 +68,7 @@
 
 ## 资料、版本和检验
 
-采用 DeepSeek 资料库的 Research_Report.md、Weapons、Pylons、Gun、Aircraft_Loadouts 及图片索引。见 [51 张图的路径与摘要](Documentation/Reference_images.csv)、[原资料出处](Documentation/Sources.csv)、[建模输入表](Scripts/profiles.csv)。保留来源编号，未附第三方原图。清单中的“资料复原 / 外形估计 / 类别草模”表示美术参考充分程度，与平台挂载史实分开。
+采用 DeepSeek 资料库的 Research_Report.md、Weapons、Pylons、Gun、Aircraft_Loadouts 及图片索引。见 [51 张图的路径与摘要](Documentation/Reference_images.csv)、[原资料出处](Documentation/Sources.csv)、[建模输入表](Scripts/profiles.csv)。[史实参考图库与研究笔记](Research/README.md)保留来源编号及图注，第三方图片仅供内部参考。清单中的“资料复原 / 外形估计 / 类别草模”表示美术参考充分程度，与平台挂载史实分开。
 
 工程基线为本机 Git 副本 J8F_Project 的 93c1043 与 J7FS_Project 的 c1198e6。前者为歼-8F。未核对远端最新提交，未写入原仓库。离线引擎沿用 J8F_Project 中的 Three.js r180，本地附带 [MIT 许可](Viewer/Three_LICENSE.txt)。
 

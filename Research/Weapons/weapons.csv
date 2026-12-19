@@ -1,0 +1,17 @@
+﻿weapon,variant,role,guidance,aero_layout,length_m,diameter_m,span_m,weight_kg,status,confidence,source,key_visual_notes,platforms
+PL-2,PL-2,short-range AAM,IR,canard-delta,2.99,0.127,0.53,76,legacy,B,S16/S17,rounded IR seeker; 4 small forward canards; 4 large tail fins; red protective cap common in photos,J-5/J-6/J-7/J-8A (historical)
+PL-2,PL-2A,short-range AAM,IR,canard-delta,2.99,0.127,0.53,76,legacy,B,S16,external envelope close to PL-2; improved seeker; no secure large external difference,J-7/J-8 series (historical)
+PL-2,PL-2B,short-range AAM,IR,canard-delta,2.99,0.127,0.53,76,legacy,B,S16/S23,improved IR seeker; seeker-window detail not securely documented; externally very close to PL-2A,J-8A; early J-8II family
+PL-4,PL-4A,medium-range AAM,SARH,AIM-7D-like,3.235,0.19,1.02 (estimate),150,cancelled,C,S33/S34/S35,long pointed radome; 4 mid-body trapezoidal all-moving wings; 4 tail stabilizing fins; white overall,J-9 intended; J-8II study only; never operational
+PL-4,PL-4B,medium-range AAM,IR,AIM-7D-like,3.128,0.19,1.02 (estimate),148,cancelled,C,S33/S34,IR seeker variant; hemispherical white seeker dome expected; no secure multi-angle photo,J-9 intended; never operational
+PL-5,PL-5A,short-range AAM,SARH,canard-delta,3.128,0.127,0.657,148 (disputed),cancelled/limited,C,S18/S19,SARH seeker would need a radar radome rather than IR dome; no reliable independent image found,J-7/J-8 studies; not operational in quantity
+PL-5,PL-5B,short-range AAM,IR,canard-delta,3.128,0.127,0.657,148 (disputed),legacy,B,S18/S19/S20,4 simple triangular forward canards; red/round seeker cap; long body; improved motor over PL-2,J-7/J-8 series
+PL-5,PL-5C,short-range AAM,IR,canard-delta,3.128,0.127,0.657,148 (disputed),legacy,B,S18/S19,external close to PL-5B; improved seeker/ECCM; B/C photo is nearest shape,"J-8 inner pylon (preferred), J-7"
+PL-5,PL-5E,short-range AAM,IR,double-delta canard,2.893,0.127,0.617,83,export/legacy,B,S19/S21,shorter and lighter; 4 double-delta forward canards; clipped tail fins; blue training rounds common,J-7/J-8 export/upgrade
+PL-5,PL-5EII,short-range AAM,IR,double-delta canard,2.893,0.127,0.617,83,upgrade,B,S19/S21,improved PL-5E; external very close to PL-5E; seeker/countermeasure details internal,J-7/J-8 upgrade potential
+PL-8,PL-8A,short-range AAM,IR,large-canard delta,2.99,0.16,0.86,120,legacy,B,S22/S23/S24,very large forward canards; long body; 4 tail fins with roll gyros; yellow/transparent seeker cover on A,J-7/J-8/JH-7/J-10/J-11
+PL-8,PL-8B,short-range AAM,IR,large-canard delta,3.0,0.16,0.86,120,upgrade,B,S23/S24,opaque seeker window; same overall shape; laser fuze; 18 km/40 g claims,J-7G/J-8II/J-10/J-11B/J-15
+PL-8,PL-8H,ship-based variant,IR,large-canard delta,,,,,other,B,S22/S23,H is the ship-based adaptation; not relevant to J-8DF/J-7FS underwing load,ship-based
+PL-11,PL-11,medium-range AAM,SARH,Aspide-derived,3.69,0.21,1.0,230,legacy,B,S27/S28,large 210 mm body; 1.0 m mid-body wings; tail control surfaces; pointed radar radome; dedicated heavy rail,J-8II/J-8D/J-8DF/J-8H (integration); J-10 early
+PL-12,PL-12,medium-range AAM,active radar,mid-wing,3.85,0.203,0.91 (estimate),180,operational,B,S29/S30/S31/S32,pointed radar radome; 4 small mid-body wings; 4 tail fins; white/grey service rounds; blue training rounds,J-8DF/J-10/J-11B/JF-17 (SD-10A)
+PL-12,SD-10A,export medium-range AAM,active radar,mid-wing,3.85,0.203,0.91 (estimate),180,export,B,S30,export designation close to PL-12; mounted underwing with rail; white/radome and red safety tags,JF-17/export
