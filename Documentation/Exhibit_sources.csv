@@ -1,0 +1,7 @@
+﻿ref,id,subject,source url,reference filenames,visual evidence,fictional changes
+C01,PL-4T,霹雳四号展品及地面照片,https://www.163.com/dy/article/JSK8VOMU0543V99X.html,PL-4_museum_exhibit.jpg · PL-4_ground_test_mount.jpg,两张照片分别能看出浅色长罩、宽中翼与窄红环。取两张照片的共同轮廓，分色取自地面照片。,原 XA-16 仅保留特殊空空武器的设定。重画中翼和小尾翼，增加背部整流条。弹体比例、翼角补片及“特型”编号均为虚构。
+C02,KD-6T,歼-7FS 早期 139 号机,https://news.qq.com/rain/a/20211208A0D2SE00,J7FS_139_early_ground.jpg,照片里的深绿色机头、白色机身和红色折线，成为这一款的主色和图案依据。,去掉旧版 XG-42 的短舱和前翼，以后掠翼、低置平尾和单垂尾形成完整侧影。浅灰主色、绿色垂尾顶端及短红折线均为原创配色。
+C03,HT-2,歼-7FS 后期迷彩照片,https://user.guancha.cn/main/content?id=979369,J7FS_139_later_camo_armed_hires.jpg,只从机身迷彩提取橄榄绿与黄褐色的配色关系。该照片没有给出这款炸弹的外形。,用圆肩、收腰尾锥、冲压感尾板和外环箍取代 XB-07 的棕色头盖、银壳及三片翼。尾部借鉴早期苏式航弹的整体观感，具体轮廓为原创。
+C04,HH-3T,霹雳二号翼下照片,http://www.airwar.ru/weapon/avv/pl2.html,PL-2_underwing_redcap.jpg · S24B_maks2009.jpg,国产照片中可见红色端帽、浅色弹身及深色窄带。苏制 S-24B 展品只提供短翼和深色尾段的外观参照。,取消 XR-24 的亮橙色和黑色圆头，改用灰蓝筒身、锥形浅色罩和带压筋的尾片。核火箭弹是本项目的架空类别，与实物的性质无关。
+C04,HH-3T,S-24B 展品,https://commons.wikimedia.org/wiki/File:S24B_maks2009.jpg,S24B_maks2009.jpg,短翼和深色尾段,仅参照外形
+C05,PL-4T_Blue,霹雳五号 E 型展示照片,http://slide.mil.news.sina.com.cn/k/slide_8_61342_75735.html,PL-5E_training_1.jpg,照片里可以直接观察到天蓝色外壳、红色端帽和黑色印字。这里只取展示配色。,由 PL-4T 的造型生成独立网格和贴图。保留深色窄环，天蓝底漆上只印小号批次数字。

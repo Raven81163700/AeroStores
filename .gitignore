@@ -1,0 +1,8 @@
+__pycache__/
+*.py[cod]
+*.blend[0-9]*
+*.tmp
+ReviewCache/
+Thumbs.db
+.DS_Store
+desktop.ini

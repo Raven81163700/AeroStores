@@ -1,0 +1,726 @@
+{
+  "Adapter_Pod.glb": {
+    "errors": 0,
+    "warnings": 0,
+    "infos": 0,
+    "triangles": 4244,
+    "nodes": 50,
+    "images": 10,
+    "materials": 5,
+    "external": false,
+    "messages": []
+  },
+  "Beam_Heavy.glb": {
+    "errors": 0,
+    "warnings": 0,
+    "infos": 0,
+    "triangles": 4244,
+    "nodes": 50,
+    "images": 10,
+    "materials": 5,
+    "external": false,
+    "messages": []
+  },
+  "Beam_High.glb": {
+    "errors": 0,
+    "warnings": 0,
+    "infos": 0,
+    "triangles": 4260,
+    "nodes": 50,
+    "images": 10,
+    "materials": 5,
+    "external": false,
+    "messages": []
+  },
+  "Beam_Light.glb": {
+    "errors": 0,
+    "warnings": 0,
+    "infos": 0,
+    "triangles": 4244,
+    "nodes": 50,
+    "images": 10,
+    "materials": 5,
+    "external": false,
+    "messages": []
+  },
+  "Beam_Tank.glb": {
+    "errors": 0,
+    "warnings": 0,
+    "infos": 0,
+    "triangles": 4244,
+    "nodes": 50,
+    "images": 10,
+    "materials": 5,
+    "external": false,
+    "messages": []
+  },
+  "Bomb_250_Class.glb": {
+    "errors": 0,
+    "warnings": 0,
+    "infos": 0,
+    "triangles": 15420,
+    "nodes": 22,
+    "images": 13,
+    "materials": 6,
+    "external": false,
+    "messages": []
+  },
+  "FYC1400.glb": {
+    "errors": 0,
+    "warnings": 0,
+    "infos": 0,
+    "triangles": 18780,
+    "nodes": 22,
+    "images": 11,
+    "materials": 5,
+    "external": false,
+    "messages": []
+  },
+  "HH-3T.glb": {
+    "errors": 0,
+    "warnings": 0,
+    "infos": 0,
+    "triangles": 36892,
+    "nodes": 105,
+    "images": 23,
+    "materials": 12,
+    "external": false,
+    "messages": []
+  },
+  "HT-2.glb": {
+    "errors": 0,
+    "warnings": 0,
+    "infos": 0,
+    "triangles": 38760,
+    "nodes": 92,
+    "images": 15,
+    "materials": 7,
+    "external": false,
+    "messages": []
+  },
+  "KD-6T.glb": {
+    "errors": 0,
+    "warnings": 0,
+    "infos": 0,
+    "triangles": 37944,
+    "nodes": 125,
+    "images": 26,
+    "materials": 13,
+    "external": false,
+    "messages": []
+  },
+  "KZ900_Study.glb": {
+    "errors": 0,
+    "warnings": 0,
+    "infos": 0,
+    "triangles": 12908,
+    "nodes": 18,
+    "images": 13,
+    "materials": 6,
+    "external": false,
+    "messages": []
+  },
+  "PL-11.glb": {
+    "errors": 0,
+    "warnings": 0,
+    "infos": 3,
+    "triangles": 35540,
+    "nodes": 150,
+    "images": 19,
+    "materials": 10,
+    "external": false,
+    "messages": [
+      {
+        "code": "IMAGE_NPOT_DIMENSIONS",
+        "message": "Image has non-power-of-two dimensions: 4096x768.",
+        "severity": 2,
+        "pointer": "/images/2"
+      },
+      {
+        "code": "IMAGE_NPOT_DIMENSIONS",
+        "message": "Image has non-power-of-two dimensions: 4096x768.",
+        "severity": 2,
+        "pointer": "/images/3"
+      }
+    ]
+  },
+  "PL-12.glb": {
+    "errors": 0,
+    "warnings": 0,
+    "infos": 3,
+    "triangles": 40580,
+    "nodes": 158,
+    "images": 19,
+    "materials": 10,
+    "external": false,
+    "messages": [
+      {
+        "code": "IMAGE_NPOT_DIMENSIONS",
+        "message": "Image has non-power-of-two dimensions: 4096x768.",
+        "severity": 2,
+        "pointer": "/images/2"
+      },
+      {
+        "code": "IMAGE_NPOT_DIMENSIONS",
+        "message": "Image has non-power-of-two dimensions: 4096x768.",
+        "severity": 2,
+        "pointer": "/images/3"
+      }
+    ]
+  },
+  "PL-12_Blue.glb": {
+    "errors": 0,
+    "warnings": 0,
+    "infos": 3,
+    "triangles": 40580,
+    "nodes": 158,
+    "images": 19,
+    "materials": 10,
+    "external": false,
+    "messages": [
+      {
+        "code": "IMAGE_NPOT_DIMENSIONS",
+        "message": "Image has non-power-of-two dimensions: 4096x768.",
+        "severity": 2,
+        "pointer": "/images/2"
+      },
+      {
+        "code": "IMAGE_NPOT_DIMENSIONS",
+        "message": "Image has non-power-of-two dimensions: 4096x768.",
+        "severity": 2,
+        "pointer": "/images/3"
+      }
+    ]
+  },
+  "PL-2.glb": {
+    "errors": 0,
+    "warnings": 0,
+    "infos": 3,
+    "triangles": 34812,
+    "nodes": 238,
+    "images": 21,
+    "materials": 13,
+    "external": false,
+    "messages": [
+      {
+        "code": "IMAGE_NPOT_DIMENSIONS",
+        "message": "Image has non-power-of-two dimensions: 4096x768.",
+        "severity": 2,
+        "pointer": "/images/2"
+      },
+      {
+        "code": "IMAGE_NPOT_DIMENSIONS",
+        "message": "Image has non-power-of-two dimensions: 4096x768.",
+        "severity": 2,
+        "pointer": "/images/3"
+      }
+    ]
+  },
+  "PL-2A.glb": {
+    "errors": 0,
+    "warnings": 0,
+    "infos": 3,
+    "triangles": 33276,
+    "nodes": 236,
+    "images": 25,
+    "materials": 13,
+    "external": false,
+    "messages": [
+      {
+        "code": "IMAGE_NPOT_DIMENSIONS",
+        "message": "Image has non-power-of-two dimensions: 4096x768.",
+        "severity": 2,
+        "pointer": "/images/2"
+      },
+      {
+        "code": "IMAGE_NPOT_DIMENSIONS",
+        "message": "Image has non-power-of-two dimensions: 4096x768.",
+        "severity": 2,
+        "pointer": "/images/3"
+      }
+    ]
+  },
+  "PL-2B.glb": {
+    "errors": 0,
+    "warnings": 0,
+    "infos": 3,
+    "triangles": 34812,
+    "nodes": 238,
+    "images": 21,
+    "materials": 13,
+    "external": false,
+    "messages": [
+      {
+        "code": "IMAGE_NPOT_DIMENSIONS",
+        "message": "Image has non-power-of-two dimensions: 4096x768.",
+        "severity": 2,
+        "pointer": "/images/2"
+      },
+      {
+        "code": "IMAGE_NPOT_DIMENSIONS",
+        "message": "Image has non-power-of-two dimensions: 4096x768.",
+        "severity": 2,
+        "pointer": "/images/3"
+      }
+    ]
+  },
+  "PL-4A.glb": {
+    "errors": 0,
+    "warnings": 0,
+    "infos": 3,
+    "triangles": 31612,
+    "nodes": 122,
+    "images": 19,
+    "materials": 10,
+    "external": false,
+    "messages": [
+      {
+        "code": "IMAGE_NPOT_DIMENSIONS",
+        "message": "Image has non-power-of-two dimensions: 4096x768.",
+        "severity": 2,
+        "pointer": "/images/2"
+      },
+      {
+        "code": "IMAGE_NPOT_DIMENSIONS",
+        "message": "Image has non-power-of-two dimensions: 4096x768.",
+        "severity": 2,
+        "pointer": "/images/3"
+      }
+    ]
+  },
+  "PL-4B.glb": {
+    "errors": 0,
+    "warnings": 0,
+    "infos": 3,
+    "triangles": 30492,
+    "nodes": 127,
+    "images": 17,
+    "materials": 10,
+    "external": false,
+    "messages": [
+      {
+        "code": "IMAGE_NPOT_DIMENSIONS",
+        "message": "Image has non-power-of-two dimensions: 4096x768.",
+        "severity": 2,
+        "pointer": "/images/2"
+      },
+      {
+        "code": "IMAGE_NPOT_DIMENSIONS",
+        "message": "Image has non-power-of-two dimensions: 4096x768.",
+        "severity": 2,
+        "pointer": "/images/3"
+      }
+    ]
+  },
+  "PL-4T.glb": {
+    "errors": 0,
+    "warnings": 0,
+    "infos": 0,
+    "triangles": 35904,
+    "nodes": 150,
+    "images": 21,
+    "materials": 11,
+    "external": false,
+    "messages": []
+  },
+  "PL-4T_Blue.glb": {
+    "errors": 0,
+    "warnings": 0,
+    "infos": 0,
+    "triangles": 35904,
+    "nodes": 150,
+    "images": 21,
+    "materials": 11,
+    "external": false,
+    "messages": []
+  },
+  "PL-5A.glb": {
+    "errors": 0,
+    "warnings": 0,
+    "infos": 3,
+    "triangles": 37436,
+    "nodes": 234,
+    "images": 23,
+    "materials": 12,
+    "external": false,
+    "messages": [
+      {
+        "code": "IMAGE_NPOT_DIMENSIONS",
+        "message": "Image has non-power-of-two dimensions: 4096x768.",
+        "severity": 2,
+        "pointer": "/images/2"
+      },
+      {
+        "code": "IMAGE_NPOT_DIMENSIONS",
+        "message": "Image has non-power-of-two dimensions: 4096x768.",
+        "severity": 2,
+        "pointer": "/images/3"
+      }
+    ]
+  },
+  "PL-5B.glb": {
+    "errors": 0,
+    "warnings": 0,
+    "infos": 3,
+    "triangles": 37852,
+    "nodes": 241,
+    "images": 27,
+    "materials": 14,
+    "external": false,
+    "messages": [
+      {
+        "code": "IMAGE_NPOT_DIMENSIONS",
+        "message": "Image has non-power-of-two dimensions: 4096x768.",
+        "severity": 2,
+        "pointer": "/images/2"
+      },
+      {
+        "code": "IMAGE_NPOT_DIMENSIONS",
+        "message": "Image has non-power-of-two dimensions: 4096x768.",
+        "severity": 2,
+        "pointer": "/images/3"
+      }
+    ]
+  },
+  "PL-5C.glb": {
+    "errors": 0,
+    "warnings": 0,
+    "infos": 3,
+    "triangles": 37852,
+    "nodes": 241,
+    "images": 21,
+    "materials": 13,
+    "external": false,
+    "messages": [
+      {
+        "code": "IMAGE_NPOT_DIMENSIONS",
+        "message": "Image has non-power-of-two dimensions: 4096x768.",
+        "severity": 2,
+        "pointer": "/images/2"
+      },
+      {
+        "code": "IMAGE_NPOT_DIMENSIONS",
+        "message": "Image has non-power-of-two dimensions: 4096x768.",
+        "severity": 2,
+        "pointer": "/images/3"
+      }
+    ]
+  },
+  "PL-5E.glb": {
+    "errors": 0,
+    "warnings": 0,
+    "infos": 3,
+    "triangles": 36460,
+    "nodes": 239,
+    "images": 21,
+    "materials": 13,
+    "external": false,
+    "messages": [
+      {
+        "code": "IMAGE_NPOT_DIMENSIONS",
+        "message": "Image has non-power-of-two dimensions: 4096x768.",
+        "severity": 2,
+        "pointer": "/images/2"
+      },
+      {
+        "code": "IMAGE_NPOT_DIMENSIONS",
+        "message": "Image has non-power-of-two dimensions: 4096x768.",
+        "severity": 2,
+        "pointer": "/images/3"
+      }
+    ]
+  },
+  "PL-5EII.glb": {
+    "errors": 0,
+    "warnings": 0,
+    "infos": 3,
+    "triangles": 36460,
+    "nodes": 239,
+    "images": 21,
+    "materials": 13,
+    "external": false,
+    "messages": [
+      {
+        "code": "IMAGE_NPOT_DIMENSIONS",
+        "message": "Image has non-power-of-two dimensions: 4096x768.",
+        "severity": 2,
+        "pointer": "/images/2"
+      },
+      {
+        "code": "IMAGE_NPOT_DIMENSIONS",
+        "message": "Image has non-power-of-two dimensions: 4096x768.",
+        "severity": 2,
+        "pointer": "/images/3"
+      }
+    ]
+  },
+  "PL-5E_Blue.glb": {
+    "errors": 0,
+    "warnings": 0,
+    "infos": 3,
+    "triangles": 35944,
+    "nodes": 239,
+    "images": 25,
+    "materials": 13,
+    "external": false,
+    "messages": [
+      {
+        "code": "IMAGE_NPOT_DIMENSIONS",
+        "message": "Image has non-power-of-two dimensions: 4096x768.",
+        "severity": 2,
+        "pointer": "/images/2"
+      },
+      {
+        "code": "IMAGE_NPOT_DIMENSIONS",
+        "message": "Image has non-power-of-two dimensions: 4096x768.",
+        "severity": 2,
+        "pointer": "/images/3"
+      }
+    ]
+  },
+  "PL-8A.glb": {
+    "errors": 0,
+    "warnings": 0,
+    "infos": 3,
+    "triangles": 47356,
+    "nodes": 265,
+    "images": 25,
+    "materials": 13,
+    "external": false,
+    "messages": [
+      {
+        "code": "IMAGE_NPOT_DIMENSIONS",
+        "message": "Image has non-power-of-two dimensions: 4096x768.",
+        "severity": 2,
+        "pointer": "/images/2"
+      },
+      {
+        "code": "IMAGE_NPOT_DIMENSIONS",
+        "message": "Image has non-power-of-two dimensions: 4096x768.",
+        "severity": 2,
+        "pointer": "/images/3"
+      }
+    ]
+  },
+  "PL-8A_Clear.glb": {
+    "errors": 0,
+    "warnings": 0,
+    "infos": 3,
+    "triangles": 48892,
+    "nodes": 267,
+    "images": 21,
+    "materials": 13,
+    "external": false,
+    "messages": [
+      {
+        "code": "IMAGE_NPOT_DIMENSIONS",
+        "message": "Image has non-power-of-two dimensions: 4096x768.",
+        "severity": 2,
+        "pointer": "/images/2"
+      },
+      {
+        "code": "IMAGE_NPOT_DIMENSIONS",
+        "message": "Image has non-power-of-two dimensions: 4096x768.",
+        "severity": 2,
+        "pointer": "/images/3"
+      }
+    ]
+  },
+  "PL-8B.glb": {
+    "errors": 0,
+    "warnings": 0,
+    "infos": 3,
+    "triangles": 47356,
+    "nodes": 265,
+    "images": 21,
+    "materials": 12,
+    "external": false,
+    "messages": [
+      {
+        "code": "IMAGE_NPOT_DIMENSIONS",
+        "message": "Image has non-power-of-two dimensions: 4096x768.",
+        "severity": 2,
+        "pointer": "/images/2"
+      },
+      {
+        "code": "IMAGE_NPOT_DIMENSIONS",
+        "message": "Image has non-power-of-two dimensions: 4096x768.",
+        "severity": 2,
+        "pointer": "/images/3"
+      }
+    ]
+  },
+  "PL-8_Trainer.glb": {
+    "errors": 0,
+    "warnings": 0,
+    "infos": 3,
+    "triangles": 39244,
+    "nodes": 140,
+    "images": 21,
+    "materials": 11,
+    "external": false,
+    "messages": [
+      {
+        "code": "IMAGE_NPOT_DIMENSIONS",
+        "message": "Image has non-power-of-two dimensions: 4096x768.",
+        "severity": 2,
+        "pointer": "/images/2"
+      },
+      {
+        "code": "IMAGE_NPOT_DIMENSIONS",
+        "message": "Image has non-power-of-two dimensions: 4096x768.",
+        "severity": 2,
+        "pointer": "/images/3"
+      }
+    ]
+  },
+  "Rack_Bomb.glb": {
+    "errors": 0,
+    "warnings": 0,
+    "infos": 0,
+    "triangles": 4244,
+    "nodes": 50,
+    "images": 10,
+    "materials": 5,
+    "external": false,
+    "messages": []
+  },
+  "Rail_Heavy.glb": {
+    "errors": 0,
+    "warnings": 0,
+    "infos": 0,
+    "triangles": 4080,
+    "nodes": 48,
+    "images": 10,
+    "materials": 5,
+    "external": false,
+    "messages": []
+  },
+  "Rail_Light.glb": {
+    "errors": 0,
+    "warnings": 0,
+    "infos": 0,
+    "triangles": 4048,
+    "nodes": 48,
+    "images": 10,
+    "materials": 5,
+    "external": false,
+    "messages": []
+  },
+  "Rail_Wide.glb": {
+    "errors": 0,
+    "warnings": 0,
+    "infos": 0,
+    "triangles": 4048,
+    "nodes": 48,
+    "images": 10,
+    "materials": 5,
+    "external": false,
+    "messages": []
+  },
+  "RocketPod_Study.glb": {
+    "errors": 0,
+    "warnings": 0,
+    "infos": 0,
+    "triangles": 13380,
+    "nodes": 44,
+    "images": 11,
+    "materials": 6,
+    "external": false,
+    "messages": []
+  },
+  "SD-10A.glb": {
+    "errors": 0,
+    "warnings": 0,
+    "infos": 3,
+    "triangles": 40580,
+    "nodes": 158,
+    "images": 19,
+    "materials": 10,
+    "external": false,
+    "messages": [
+      {
+        "code": "IMAGE_NPOT_DIMENSIONS",
+        "message": "Image has non-power-of-two dimensions: 4096x768.",
+        "severity": 2,
+        "pointer": "/images/2"
+      },
+      {
+        "code": "IMAGE_NPOT_DIMENSIONS",
+        "message": "Image has non-power-of-two dimensions: 4096x768.",
+        "severity": 2,
+        "pointer": "/images/3"
+      }
+    ]
+  },
+  "Tag_Red.glb": {
+    "errors": 0,
+    "warnings": 0,
+    "infos": 0,
+    "triangles": 580,
+    "nodes": 4,
+    "images": 4,
+    "materials": 2,
+    "external": false,
+    "messages": []
+  },
+  "Trial_Blue.glb": {
+    "errors": 0,
+    "warnings": 0,
+    "infos": 3,
+    "triangles": 35100,
+    "nodes": 170,
+    "images": 21,
+    "materials": 13,
+    "external": false,
+    "messages": [
+      {
+        "code": "IMAGE_NPOT_DIMENSIONS",
+        "message": "Image has non-power-of-two dimensions: 4096x768.",
+        "severity": 2,
+        "pointer": "/images/2"
+      },
+      {
+        "code": "IMAGE_NPOT_DIMENSIONS",
+        "message": "Image has non-power-of-two dimensions: 4096x768.",
+        "severity": 2,
+        "pointer": "/images/3"
+      }
+    ]
+  },
+  "Trial_Red.glb": {
+    "errors": 0,
+    "warnings": 0,
+    "infos": 3,
+    "triangles": 44604,
+    "nodes": 194,
+    "images": 23,
+    "materials": 12,
+    "external": false,
+    "messages": [
+      {
+        "code": "IMAGE_NPOT_DIMENSIONS",
+        "message": "Image has non-power-of-two dimensions: 4096x768.",
+        "severity": 2,
+        "pointer": "/images/2"
+      },
+      {
+        "code": "IMAGE_NPOT_DIMENSIONS",
+        "message": "Image has non-power-of-two dimensions: 4096x768.",
+        "severity": 2,
+        "pointer": "/images/3"
+      }
+    ]
+  },
+  "Type23-3_Muzzle.glb": {
+    "errors": 0,
+    "warnings": 0,
+    "infos": 0,
+    "triangles": 4580,
+    "nodes": 45,
+    "images": 6,
+    "materials": 4,
+    "external": false,
+    "messages": []
+  }
+}

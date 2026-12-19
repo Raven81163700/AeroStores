@@ -1,0 +1,11 @@
+# Preserve the byte-exact release and its checksum manifest across platforms.
+* -text
+*.png binary
+*.jpg binary
+*.webp binary
+*.mp4 binary
+*.glb binary
+*.blend binary
+Materials/AS_Materials.blend filter=lfs diff=lfs merge=lfs -text
+Modeling/AeroStores.blend filter=lfs diff=lfs merge=lfs -text
+Modeling/AeroStores_43.blend filter=lfs diff=lfs merge=lfs -text

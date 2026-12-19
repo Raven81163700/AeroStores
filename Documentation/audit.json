@@ -1,0 +1,341 @@
+{
+  "version": "4.5.18 LTS",
+  "images": 122,
+  "scenes": [
+    "01 | Six families",
+    "02 | PL and stores",
+    "03 | Special collection"
+  ],
+  "assets": {
+    "PL-2": {
+      "objects": 231,
+      "unique_meshes": 84,
+      "length": 2.99,
+      "max_radial_diameter": 0.53071,
+      "glb_images": 21,
+      "thumbnail": true
+    },
+    "PL-2A": {
+      "objects": 229,
+      "unique_meshes": 82,
+      "length": 2.99,
+      "max_radial_diameter": 0.53071,
+      "glb_images": 25,
+      "thumbnail": true
+    },
+    "PL-2B": {
+      "objects": 231,
+      "unique_meshes": 84,
+      "length": 2.99,
+      "max_radial_diameter": 0.53071,
+      "glb_images": 21,
+      "thumbnail": true
+    },
+    "PL-4A": {
+      "objects": 115,
+      "unique_meshes": 55,
+      "length": 3.235,
+      "max_radial_diameter": 1.02003,
+      "glb_images": 19,
+      "thumbnail": true
+    },
+    "PL-4B": {
+      "objects": 120,
+      "unique_meshes": 60,
+      "length": 3.128,
+      "max_radial_diameter": 1.02003,
+      "glb_images": 17,
+      "thumbnail": true
+    },
+    "PL-5A": {
+      "objects": 227,
+      "unique_meshes": 80,
+      "length": 3.128,
+      "max_radial_diameter": 0.65767,
+      "glb_images": 23,
+      "thumbnail": true
+    },
+    "PL-5B": {
+      "objects": 234,
+      "unique_meshes": 87,
+      "length": 3.128,
+      "max_radial_diameter": 0.65767,
+      "glb_images": 27,
+      "thumbnail": true
+    },
+    "PL-5C": {
+      "objects": 234,
+      "unique_meshes": 87,
+      "length": 3.128,
+      "max_radial_diameter": 0.65767,
+      "glb_images": 21,
+      "thumbnail": true
+    },
+    "PL-5E": {
+      "objects": 232,
+      "unique_meshes": 85,
+      "length": 2.893,
+      "max_radial_diameter": 0.61768,
+      "glb_images": 21,
+      "thumbnail": true
+    },
+    "PL-5EII": {
+      "objects": 232,
+      "unique_meshes": 85,
+      "length": 2.893,
+      "max_radial_diameter": 0.61768,
+      "glb_images": 21,
+      "thumbnail": true
+    },
+    "PL-8A": {
+      "objects": 258,
+      "unique_meshes": 102,
+      "length": 2.99,
+      "max_radial_diameter": 0.86063,
+      "glb_images": 25,
+      "thumbnail": true
+    },
+    "PL-8B": {
+      "objects": 258,
+      "unique_meshes": 102,
+      "length": 3.0,
+      "max_radial_diameter": 0.86063,
+      "glb_images": 21,
+      "thumbnail": true
+    },
+    "PL-11": {
+      "objects": 143,
+      "unique_meshes": 65,
+      "length": 3.69,
+      "max_radial_diameter": 1.00003,
+      "glb_images": 19,
+      "thumbnail": true
+    },
+    "PL-12": {
+      "objects": 151,
+      "unique_meshes": 73,
+      "length": 3.85,
+      "max_radial_diameter": 0.91003,
+      "glb_images": 19,
+      "thumbnail": true
+    },
+    "SD-10A": {
+      "objects": 151,
+      "unique_meshes": 73,
+      "length": 3.85,
+      "max_radial_diameter": 0.91003,
+      "glb_images": 19,
+      "thumbnail": true
+    },
+    "PL-5E_Blue": {
+      "objects": 232,
+      "unique_meshes": 85,
+      "length": 2.893,
+      "max_radial_diameter": 0.61768,
+      "glb_images": 25,
+      "thumbnail": true
+    },
+    "PL-8_Trainer": {
+      "objects": 134,
+      "unique_meshes": 71,
+      "length": 2.99,
+      "max_radial_diameter": 0.86002,
+      "glb_images": 21,
+      "thumbnail": true
+    },
+    "PL-12_Blue": {
+      "objects": 151,
+      "unique_meshes": 73,
+      "length": 3.85,
+      "max_radial_diameter": 0.91003,
+      "glb_images": 19,
+      "thumbnail": true
+    },
+    "PL-8A_Clear": {
+      "objects": 260,
+      "unique_meshes": 104,
+      "length": 2.99,
+      "max_radial_diameter": 0.86063,
+      "glb_images": 21,
+      "thumbnail": true
+    },
+    "Trial_Red": {
+      "objects": 187,
+      "unique_meshes": 85,
+      "length": 2.99,
+      "max_radial_diameter": 0.86002,
+      "glb_images": 23,
+      "thumbnail": true
+    },
+    "Trial_Blue": {
+      "objects": 163,
+      "unique_meshes": 70,
+      "length": 3.128,
+      "max_radial_diameter": 0.65701,
+      "glb_images": 21,
+      "thumbnail": true
+    },
+    "FYC1400": {
+      "objects": 18,
+      "unique_meshes": 18,
+      "length": 5.22,
+      "max_radial_diameter": 1.41483,
+      "glb_images": 11,
+      "thumbnail": true
+    },
+    "KZ900_Study": {
+      "objects": 15,
+      "unique_meshes": 15,
+      "length": 3.65,
+      "max_radial_diameter": 0.48708,
+      "glb_images": 13,
+      "thumbnail": true
+    },
+    "Bomb_250_Class": {
+      "objects": 18,
+      "unique_meshes": 18,
+      "length": 2.22,
+      "max_radial_diameter": 0.69903,
+      "glb_images": 13,
+      "thumbnail": true
+    },
+    "RocketPod_Study": {
+      "objects": 41,
+      "unique_meshes": 41,
+      "length": 1.671,
+      "max_radial_diameter": 0.40477,
+      "glb_images": 11,
+      "thumbnail": true
+    },
+    "Type23-3_Muzzle": {
+      "objects": 43,
+      "unique_meshes": 43,
+      "length": 0.385,
+      "max_radial_diameter": 0.21806,
+      "glb_images": 6,
+      "thumbnail": true
+    },
+    "Beam_Light": {
+      "objects": 47,
+      "unique_meshes": 47,
+      "length": 1.46,
+      "max_radial_diameter": 0.35905,
+      "glb_images": 10,
+      "thumbnail": true
+    },
+    "Beam_High": {
+      "objects": 47,
+      "unique_meshes": 47,
+      "length": 1.63,
+      "max_radial_diameter": 0.56969,
+      "glb_images": 10,
+      "thumbnail": true
+    },
+    "Beam_Heavy": {
+      "objects": 47,
+      "unique_meshes": 47,
+      "length": 1.85,
+      "max_radial_diameter": 0.47717,
+      "glb_images": 10,
+      "thumbnail": true
+    },
+    "Beam_Tank": {
+      "objects": 47,
+      "unique_meshes": 47,
+      "length": 1.32,
+      "max_radial_diameter": 0.43501,
+      "glb_images": 10,
+      "thumbnail": true
+    },
+    "Rack_Bomb": {
+      "objects": 47,
+      "unique_meshes": 47,
+      "length": 1.08,
+      "max_radial_diameter": 0.34451,
+      "glb_images": 10,
+      "thumbnail": true
+    },
+    "Adapter_Pod": {
+      "objects": 47,
+      "unique_meshes": 47,
+      "length": 1.18,
+      "max_radial_diameter": 0.38677,
+      "glb_images": 10,
+      "thumbnail": true
+    },
+    "Rail_Light": {
+      "objects": 45,
+      "unique_meshes": 45,
+      "length": 2.11,
+      "max_radial_diameter": 0.15192,
+      "glb_images": 10,
+      "thumbnail": true
+    },
+    "Rail_Wide": {
+      "objects": 45,
+      "unique_meshes": 45,
+      "length": 2.18,
+      "max_radial_diameter": 0.17144,
+      "glb_images": 10,
+      "thumbnail": true
+    },
+    "Rail_Heavy": {
+      "objects": 45,
+      "unique_meshes": 45,
+      "length": 2.41,
+      "max_radial_diameter": 0.22134,
+      "glb_images": 10,
+      "thumbnail": true
+    },
+    "Tag_Red": {
+      "objects": 2,
+      "unique_meshes": 2,
+      "length": 0.37,
+      "max_radial_diameter": 0.06907,
+      "glb_images": 4,
+      "thumbnail": true
+    },
+    "PL-4T": {
+      "objects": 143,
+      "unique_meshes": 86,
+      "length": 3.54,
+      "max_radial_diameter": 1.1061,
+      "glb_images": 21,
+      "thumbnail": true
+    },
+    "KD-6T": {
+      "objects": 117,
+      "unique_meshes": 108,
+      "length": 5.44,
+      "max_radial_diameter": 2.99435,
+      "glb_images": 26,
+      "thumbnail": true
+    },
+    "HT-2": {
+      "objects": 85,
+      "unique_meshes": 70,
+      "length": 3.18,
+      "max_radial_diameter": 0.9,
+      "glb_images": 15,
+      "thumbnail": true
+    },
+    "HH-3T": {
+      "objects": 99,
+      "unique_meshes": 78,
+      "length": 2.74,
+      "max_radial_diameter": 0.72633,
+      "glb_images": 23,
+      "thumbnail": true
+    },
+    "PL-4T_Blue": {
+      "objects": 143,
+      "unique_meshes": 86,
+      "length": 3.54,
+      "max_radial_diameter": 1.1061,
+      "glb_images": 21,
+      "thumbnail": true
+    }
+  },
+  "components": 70,
+  "materials": 54
+}
